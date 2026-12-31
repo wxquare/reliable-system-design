@@ -1,0 +1,6 @@
+book/
+.agents/work/
+.agents/worktrees/
+__pycache__/
+*.pyc
+node_modules/

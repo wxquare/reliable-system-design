@@ -1,0 +1,20 @@
+ M AGENTS.md
+ M books/reliable-system-design/book.toml
+ M books/reliable-system-design/src/README.md
+ M books/reliable-system-design/src/SUMMARY.md
+ M books/reliable-system-design/src/appendix/glossary.md
+ M books/reliable-system-design/src/appendix/references.md
+ M books/reliable-system-design/src/appendix/tooling.md
+ M books/reliable-system-design/src/chapters/04-data-modeling-evolution.md
+ M books/reliable-system-design/src/chapters/08-task-scheduling-reliable-execution.md
+ M books/reliable-system-design/src/chapters/11-short-link-system-design.md
+ M books/reliable-system-design/src/chapters/12-data-flow-complex-read.md
+ D books/reliable-system-design/src/chapters/15-configuration-management.md
+ D books/reliable-system-design/src/chapters/16-security-access-control-resource-isolation.md
+ M package.json
+ M test/reliable-system-design-governance.test.js
+ M tools/check-reliable-system-design.py
+ M tools/test_check_reliable_system_design.py
+?? books/reliable-system-design/archive/configuration-authorization-pre-merge/
+?? books/reliable-system-design/src/chapters/15-configuration-access-control.md
+?? tools/verify-configuration-examples.py

@@ -1,0 +1,177 @@
+{
+  "source_head": "cba92aa6a5c32c7905e1607f3c3e014dfd561f9c",
+  "source_dirty": true,
+  "chapters": [
+    {
+      "old": "chapters/01-system-design-guide-methodology.md",
+      "new": "01-foundations/01-system-design.md",
+      "number": 1,
+      "old_number": 1,
+      "sha256": "4ff2c46490b12e7896357cebc6fc07f13c58a8446d882d335c9ecd55affd3aff",
+      "fence_sha256": "5365128a9137185548cbe5b14c1001c0567d066119fb0bcf5418df09310d5f6b",
+      "target_sha256": "b1c350150309fc2744faa846d24cc5029b2fc610288cf98b8d15f92e5108a0ba"
+    },
+    {
+      "old": "chapters/04-data-modeling-evolution.md",
+      "new": "01-foundations/02-data-modeling.md",
+      "number": 2,
+      "old_number": 4,
+      "sha256": "2cd06b5d2f5404b90afd603eb97975498e6a513366266574efcb6c278495d1b1",
+      "fence_sha256": "b3f2fd07cf37a9009ff80f74dfcdfe649826681f4c1495015f2610fba8f21f94",
+      "target_sha256": "8f7c8b541b140d0a00b9efda95c92e259dac334239c0c4c9e8fc02e8be9236e2"
+    },
+    {
+      "old": "chapters/02-coding-principles-design-patterns.md",
+      "new": "01-foundations/03-coding-and-review.md",
+      "number": 3,
+      "old_number": 2,
+      "sha256": "96fe0be604dcf8160893312d5faae4dcb494e095591361077ffb66be41fff0c7",
+      "fence_sha256": "cc1659ec42ce43f33500a96035e006cecf688bef28efcd88fcec3f6c7a1189fa",
+      "target_sha256": "e77950aeac046ea7fa67b6f712419d26ddb2a244204183c364f83cf65d3e05fe"
+    },
+    {
+      "old": "chapters/03-production-resilience-safeguards.md",
+      "new": "01-foundations/04-production-reliability.md",
+      "number": 4,
+      "old_number": 3,
+      "sha256": "f06939f8aa88008883ac3898be459a3c6ad01fd32a8d8abfe037d64bbbbb1ff6",
+      "fence_sha256": "9b79dc2c2e73643b8a6ba22efddb32ebd47bfbdaefd54b0df105ee3f1dbe9be4",
+      "target_sha256": "804bddba99dffe8074213ab39c01f5c7732adcce556e28814e5eca591f466f00"
+    },
+    {
+      "old": "chapters/09-reliable-async-processing.md",
+      "new": "01-foundations/05-reliable-messaging.md",
+      "number": 5,
+      "old_number": 9,
+      "sha256": "b6052e5f20d918404a641df345f45dc92b23b19727f41e0496d35094fa4e47b5",
+      "fence_sha256": "47de7d94eb97243e02a92861a80b689aa86bbd2e65d9ab2382e11624e878aadf",
+      "target_sha256": "c40e0bf3ed58cc2abb316af8368302ab1b0996ab91efe5409a8700ef03b3e283"
+    },
+    {
+      "old": "chapters/07-long-lifecycle-business-process.md",
+      "new": "01-foundations/06-business-lifecycle.md",
+      "number": 6,
+      "old_number": 7,
+      "sha256": "0f2ff8f4d2567adb699ba677e8d675c45209022dbd628c38a0252ad0dfde2a42",
+      "fence_sha256": "734fb851473cae961e9f0ca6a95da960ebe22f623fda0afbd6b5bc4829d47c48",
+      "target_sha256": "903ab295bc1d21785d2bfceacca2545fddc62d14a9d72cb1ecdd0eff293d00c6"
+    },
+    {
+      "old": "chapters/08-task-scheduling-reliable-execution.md",
+      "new": "01-foundations/07-task-scheduling.md",
+      "number": 7,
+      "old_number": 8,
+      "sha256": "76d8e6927bf806b5e277c61bdaeb55836dc75320166c02d0929219091ff34276",
+      "fence_sha256": "8283f0e5100dd74c79563e058e2b55b00dff384cb850ea1718d6b0afa7b2699e",
+      "target_sha256": "35b8772f736eb6baeb3f1f354ce610928f642c99f155d3ffb47b894609b1b4da"
+    },
+    {
+      "old": "chapters/15-configuration-access-control.md",
+      "new": "01-foundations/08-configuration-and-access.md",
+      "number": 8,
+      "old_number": 15,
+      "sha256": "965846a1298b11c8ea0304d03f0f2c6d4089be589dc63a2920adc1c3da6b0208",
+      "fence_sha256": "fe8df16aa0c517469948e78c4477c1cdc051e1286e3eb123ea549ba2f69571ad",
+      "target_sha256": "b652a4b94996c1428563507d208fe0c7e2134a878d994ba861e3222c9e2baa53"
+    },
+    {
+      "old": "chapters/12-data-flow-complex-read.md",
+      "new": "02-ecommerce/09-search.md",
+      "number": 9,
+      "old_number": 12,
+      "sha256": "56b6a6e2ff4b3e124b0180c06489dfc9865e051342fc5854b2fde8ce15d78edc",
+      "fence_sha256": "9a85323f4728057c138b328978cc80d1dce7b360fa6253524905fcf074497c4a",
+      "target_sha256": "5f296b00f2e993a11ee5c1dd1125fdc52f2adec16ea9065ab4f73316384187e4"
+    },
+    {
+      "old": "chapters/10-product-detail-cache-system.md",
+      "new": "02-ecommerce/10-product-cache.md",
+      "number": 10,
+      "old_number": 10,
+      "sha256": "bd963f2240bfba3d6deefc0226c041e04b50ceaa8e3a1dd1ec3f2c5707e835b1",
+      "fence_sha256": "63c5b7626e6e04d9e780459b1efb30e299337dc170d9a05ad091809dc176f4b9",
+      "target_sha256": "61943ba6674e4cdfb76b1129aec180d9465f2030fb40026919ea06952e5ee652"
+    },
+    {
+      "old": "chapters/20-ecommerce-discovery-checkout.md",
+      "new": "02-ecommerce/11-discovery-and-checkout.md",
+      "number": 11,
+      "old_number": 20,
+      "sha256": "5b2881bcc249d475a49a57b82645aa68bb389bf8fdf5a22f6cc47cf8c5ced304",
+      "fence_sha256": "0f1664abbcde0a6ea183d02a67f75d0bf929d3349e97f40f302b5a6a36b3fb48",
+      "target_sha256": "7ee77a77d384cba11af1ab1d6f6bf5700345257d6f0b01a3296ceb0228f135b2"
+    },
+    {
+      "old": "chapters/19-marketing-pricing-system.md",
+      "new": "02-ecommerce/12-marketing-and-pricing.md",
+      "number": 12,
+      "old_number": 19,
+      "sha256": "dec5a29f7f67dc4437993a8d344627359d3f6740230220a77d9da9c8dcaba91d",
+      "fence_sha256": "ad4c47c41fe6a0e7cac3ace61d90a4e0146e1e20678c471bc75b329913cad490",
+      "target_sha256": "b0c6577271f142f05b40c4274108da82133f6107127640074fe17baafa02e46b"
+    },
+    {
+      "old": "chapters/05-inventory-system-reliable-write-invariants.md",
+      "new": "02-ecommerce/13-inventory.md",
+      "number": 13,
+      "old_number": 5,
+      "sha256": "2631f9204a947daf1aa9507785f63c3b043dcdb56623f74595d8211075573396",
+      "fence_sha256": "0f70c0f56f6077f7154bba35f020715349174794fe3e294cf730d787e80065ca",
+      "target_sha256": "b4cafb7646e740f2e194fda84fd1911f44174414f4c3fe24a4c67668025dd17d"
+    },
+    {
+      "old": "chapters/06-order-system-cross-domain-transaction-orchestration.md",
+      "new": "02-ecommerce/14-order-processing.md",
+      "number": 14,
+      "old_number": 6,
+      "sha256": "9d5ea8dd0474149a97b17c5ffd489586e03210b449d8d9482286824b2ea6851a",
+      "fence_sha256": "e345e3745025ca181d4430cbcae6d2ce61beebb4e68973d679b369685861243f",
+      "target_sha256": "c5ca3774a2aff68c6e87a53865900a683cfda09d9c33a76bd172ef4efec639e3"
+    },
+    {
+      "old": "chapters/14-high-concurrency-hotspot-governance.md",
+      "new": "02-ecommerce/15-flash-sales.md",
+      "number": 15,
+      "old_number": 14,
+      "sha256": "8384cbbf10739461911765c1b12b2b38d41662b2588a69df160fca0ee8f46a91",
+      "fence_sha256": "7812413f9c332220f64ad09eb422a45d77761fb44a93c8d5e6a7cd2228179a10",
+      "target_sha256": "8c0d4674497164b4f6c47ba8b0e635ac357be64946223de54e2e4980a792b8b7"
+    },
+    {
+      "old": "chapters/11-short-link-system-design.md",
+      "new": "03-case-studies/16-short-links.md",
+      "number": 16,
+      "old_number": 11,
+      "sha256": "43341622b0a370b23648053062527944df9251527fe27019d91914d7b3449621",
+      "fence_sha256": "9f063a92d8c547459238c6461d59d709f41bea5a0d5431c26f588e772d70bbba",
+      "target_sha256": "bf7ca4c7efbdcb794868780b40bc9f38380dc404d1ca424f15e6aba55bea6836"
+    },
+    {
+      "old": "chapters/13-near-real-time-statistics.md",
+      "new": "03-case-studies/17-near-real-time-analytics.md",
+      "number": 17,
+      "old_number": 13,
+      "sha256": "e28e09a922c45a5a1a74f45cba8641ebe65f45f38e40f5823debb7d5839e8be3",
+      "fence_sha256": "b3915ffa4c186d850986aa6d9523b0f2dd8f07e8618afb06f7be06e5dedccd48",
+      "target_sha256": "7d7be716570d67e28ece75619c7062794cf44e80906780e41c67641376cef6e9"
+    },
+    {
+      "old": "chapters/17-feed-timeline-system.md",
+      "new": "03-case-studies/18-feed.md",
+      "number": 18,
+      "old_number": 17,
+      "sha256": "ea4effd4871c014e57a8b0ccc88b65f803de1e68f1b4fc1af8663c9bbf361722",
+      "fence_sha256": "e5ff81db681aa143b334836e13e8c84c1be1c8b3bae9cc04b0759435818909b7",
+      "target_sha256": "674208df76fdb4f27e43e96ece119cdd9d5728f1bdbeb9b246465fe0a0eea5ff"
+    },
+    {
+      "old": "chapters/18-instant-messaging-system-design.md",
+      "new": "03-case-studies/19-instant-messaging.md",
+      "number": 19,
+      "old_number": 18,
+      "sha256": "b886fcf1251c1027da303e2a561dd43b3c8466bc30708ac8d531037e5845cf77",
+      "fence_sha256": "77f84f62912e32ce48da91ec68c46fc8af6791b0023163ad544b5a65f0dc26a6",
+      "target_sha256": "e3500c430c6c5e17f5a860e13c65ba0d435814a4c2bc76f110a9bcc674285195"
+    }
+  ]
+}
