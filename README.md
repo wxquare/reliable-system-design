@@ -21,6 +21,10 @@
 
 本地迁移已在 .agents/work/bin/ 安装 mdBook 0.5.2 供 Makefile 自动使用，该二进制不纳入版本控制。其他机器需自行安装同版本 mdBook。
 
-## 发布阅读站
+## 自动发布阅读站
 
-运行 make publish 会先检查、测试并构建，再推送生成页面到 wxquare/reliable-system-design-pages。该公开仓库仅包含站点产物。源码仓库的现有 CI 继续检查与生成预览，站点发布从已验证的本地版本显式执行，无需在 GitHub 中保存跨仓库凭据。原博客及其发布流程不参与。
+推送到 main 后，GitHub Actions 自动运行检查、测试和构建。全部通过后，将同一次构建产物推送到公开静态仓库 wxquare/reliable-system-design-pages，由 GitHub Pages 更新在线阅读站。PR 和其他分支仅检查，不发布。过期提交自动跳过，部署任务串行运行。
+
+部署使用只对静态站点仓库有写权限的专用 Deploy Key。私钥保存在源码仓库的 PAGES_DEPLOY_KEY Secret，GitHub SSH 主机公钥保存在 PAGES_KNOWN_HOSTS Variable。无需授予对博客或其他仓库的写权限。
+
+可以在 Actions 页手动运行 Check and deploy book 重新检查与发布 main。make publish 仍提供本地手动发布方式。发布标识见站点 build-info.json，可对应来源提交。原博客及其发布流程不参与。

@@ -1,11 +1,16 @@
 from pathlib import Path
-import os,subprocess,shutil,sys
+import os,subprocess,shutil,sys,argparse
 ROOT=Path(__file__).resolve().parents[1]
-REMOTE='https://github.com/wxquare/reliable-system-design-pages.git'
+REMOTE=os.environ.get('RSD_PAGES_REMOTE','https://github.com/wxquare/reliable-system-design-pages.git')
+if REMOTE not in ('https://github.com/wxquare/reliable-system-design-pages.git','git@github.com:wxquare/reliable-system-design-pages.git'):
+ raise SystemExit('Unexpected deployment repository')
 def run(*args,**kw):
  return subprocess.run(args,cwd=kw.pop('cwd',ROOT),check=True,**kw)
 def main():
- run('make','check','test','build','PYTHON='+sys.executable)
+ parser=argparse.ArgumentParser()
+ parser.add_argument('--skip-build',action='store_true',help='Publish the artifact already validated by CI')
+ args=parser.parse_args()
+ if not args.skip_build:run('make','check','test','build','PYTHON='+sys.executable)
  output=ROOT/'book'
  if not (output/'index.html').is_file():raise SystemExit('Missing built index')
  work=ROOT/'.agents/work/pages-publish'
