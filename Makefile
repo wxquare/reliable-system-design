@@ -18,3 +18,7 @@ serve:
 
 integration:
 	$(PYTHON) -I tools/verify_examples.py --integration
+
+.PHONY: publish
+publish:
+	$(PYTHON) tools/publish_pages.py

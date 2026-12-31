@@ -12,7 +12,7 @@ command = "python3 tools/mermaid-preprocessor.py"
 
 [output.html]
 no-section-label = true
-site-url = "/reliable-system-design/"
+site-url = "/reliable-system-design-pages/"
 additional-js = ["mermaid.min.js", "mermaid-init.js", "theme/reader.js"]
 additional-css = ["theme/reader.css"]
 
