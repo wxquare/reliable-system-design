@@ -37,7 +37,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-c36b10f2.js";
+            window.path_to_searchindex_js = "searchindex-729a5351.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-e2459a66.js"></script>
@@ -9156,8 +9156,9 @@ sequenceDiagram
 <li><a id="ref-16-3"></a> OpenFGA：<a href="https://openfga.dev/docs/interacting/consistency">Query Consistency Modes</a>。滚动文档；核验：2026-12-16。 补充核验：2026-12-28，仅复核MINIMIZE_LATENCY 与 HIGHER_CONSISTENCY 的缓存边界；其余沿用上述历史版本记录。 本次补充核验：2026-12-29，仅核对本章明确引用的小节。</li>
 </ol>
 <div style="break-before: page; page-break-before: always;"></div>
-<p><a id="第 -11- 章-搜索系统设计从更新可见到查询优化与索引重建"></a>
-<a id="第-12-章-搜索系统设计从更新可见到查询优化与索引重建"></a></p>
+<p><a id="第 -11- 章-搜索系统设计从更新可见到查询优化与索引重建"></a></p>
+<p>本章维护搜索容量模型的完整假设、推导与验证边界。<a href="https://github.com/wxquare/interview-primer/blob/master/system-design/02-通用系统设计.md">面试练习</a>提供答题骨架和递进追问。</p>
+<p><a id="第-12-章-搜索系统设计从更新可见到查询优化与索引重建"></a></p>
 <h1 id="第-9-章-搜索系统设计从更新可见到查询优化与索引重建"><a class="header" href="#第-9-章-搜索系统设计从更新可见到查询优化与索引重建">第 9 章 搜索系统设计：从更新可见到查询优化与索引重建</a></h1>
 <p>本章设计一个持续更新的商品搜索系统：一亿条商品文档、峰值每秒三万次查询和两万条商品变更，查询端到端 P99 不超过二百毫秒，正常变更在五秒内可检索。下面先固定容量假设，再给出投影数据模型、可靠写入、查询与分页实现，最后走通不停机重建和故障恢复。推荐、Feed 与详情用于对比同一设计在其他读路径上的变化。所有容量数字均为场景假设，实际部署必须用混合读写和故障负载验证。</p>
 <p>可以把它理解成一本不断更新的商品目录：顾客持续查找，商家持续改写，目录改版时搜索仍要继续。核心矛盾是读写争抢资源、下架与撤权需要优先收敛、重复乱序不能使状态倒退，以及新旧目录必须在持续变更中完成交接。搜索负责找到商品并给出展示快照；旧价格是否可成交，要由交易侧重新核价、校验购买资格并取得库存承诺。</p>
